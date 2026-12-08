@@ -4,9 +4,8 @@ Final project of the course Programming for Data Science (ESILV).
 
 ## Team members
 
-- FirstName FamilyName (team head)
-- FirstName FamilyName
-- FirstName FamilyName
+- Najib Adamo (team head)
+- Arthur Dandolo
 
 ## Project goal
 
